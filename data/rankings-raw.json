@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T01:30:04.190Z",
+  "fetchedAt": "2026-12-03T06:29:54.161Z",
   "extract": {
     "results": [
       {
@@ -21,8 +21,8 @@
         "error": "Failed to fetch url"
       }
     ],
-    "response_time": 6.36,
-    "request_id": "7f895fc6-6ecb-4a0e-bdbc-e72058897a61"
+    "response_time": 6.99,
+    "request_id": "ee8443f8-430c-4675-9fd4-74411c44a4de"
   },
   "search": {
     "query": "jiujitsu.net current pound for pound BJJ rankings top ranked athletes by division",
@@ -33,10 +33,10 @@
       {
         "url": "https://jiujitsu.net/athlete/juergen-weichert",
         "title": "JiuJitsu.net — Rankings, Videos, News and More",
-        "content": "Juergen R. Weichert Rating: 1,207 | Belt: PURPLE | Team: Pound for Pound Deutschland | Country: Ranks Male / Master 4 / PURPLE / : Rank 301, Rating 1207 Male / Master 4 / PURPLE / Middle: Rank 70, Rating 1207 Male / Master 5 / PURPLE / : Rank 144, Rating 1207 Male / Master 5 / PURPLE / Light: Rank 34, Rating 1207 Registrations 2026-12-05: Dublin Fall International Open IBJJF Jiu-Jitsu Championship 2026 - PURPLE / Master 5 / Male / Light 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - PURPLE / Master 6 / Male / Light 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - PURPLE / Master 6 / Male / Light Medals 2022-02-15: European IBJJF Jiu-Jitsu Championship 2022 (Flo) - WHITE / Master 5 / Male / Light (Place 1) 2023-01-26: European IBJJF Jiu-Jitsu Championship 2023 (Flo) - BLUE [...] European IBJJF Jiu-Jitsu Championship 2023 (Flo) - BLUE / Master 5 / Male / Light (Place 2) 2019-01-01: German National IBJJF Jiu-Jitsu Championship 2019 - WHITE / Master 2 / Male / Middle (Place 3) 2019-01-01: Munich International Open IBJJF Jiu-Jitsu Championship 2019 - WHITE / Master 3 / Male / Middle (Place 3) 2020-01-01: Munich International Open IBJJF Jiu-Jitsu Championship 2020 - WHITE / Master 3 / Male / Middle (Place 3) 2022-05-08: Master International Jiu-Jitsu Championship - Europe 2022 (Results) - BLUE / Master 5 / Male / Light (Place 3) 2023-04-30: Master International Jiu-Jitsu Championship - Europe 2023 (Results) - BLUE / Master 5 / Male / Light (Place 3)",
-        "score": 0.43644187,
+        "content": "Juergen R. Weichert Rating: 1,207 | Belt: PURPLE | Team: Pound for Pound Deutschland | Country: Ranks Male / Master 4 / PURPLE / : Rank 299, Rating 1207 Male / Master 4 / PURPLE / Middle: Rank 70, Rating 1207 Male / Master 5 / PURPLE / : Rank 143, Rating 1207 Male / Master 5 / PURPLE / Light: Rank 33, Rating 1207 Registrations 2026-12-05: Dublin Fall International Open IBJJF Jiu-Jitsu Championship 2026 - PURPLE / Master 5 / Male / Light 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - PURPLE / Master 6 / Male / Light Medals 2022-02-15: European IBJJF Jiu-Jitsu Championship 2022 (Flo) - WHITE / Master 5 / Male / Light (Place 1) 2023-01-26: European IBJJF Jiu-Jitsu Championship 2023 (Flo) - BLUE / Master 5 / Male / Light (Place 2) 2019-01-01: German National IBJJF Jiu-Jitsu [...] Light (Place 2) 2019-01-01: German National IBJJF Jiu-Jitsu Championship 2019 - WHITE / Master 2 / Male / Middle (Place 3) 2019-01-01: Munich International Open IBJJF Jiu-Jitsu Championship 2019 - WHITE / Master 3 / Male / Middle (Place 3) 2020-01-01: Munich International Open IBJJF Jiu-Jitsu Championship 2020 - WHITE / Master 3 / Male / Middle (Place 3) 2022-05-08: Master International Jiu-Jitsu Championship - Europe 2022 (Results) - BLUE / Master 5 / Male / Light (Place 3) 2023-04-30: Master International Jiu-Jitsu Championship - Europe 2023 (Results) - BLUE / Master 5 / Male / Light (Place 3)",
+        "score": 0.4449868,
         "raw_content": null,
-        "id": "2a74af-00"
+        "id": "277d64-00"
       },
       {
         "url": "https://jiujitsu.net/athlete/niklas-josef-heyer",
@@ -44,7 +44,7 @@
         "content": "Niklas Josef Heyer Rating: 1,555 | Belt: PURPLE | Team: Pound for Pound Deutschland | Country: Ranks Male / Adult / PURPLE / : Rank 929, Rating 1555 Male / Adult / PURPLE / Medium Heavy: Rank 148, Rating 1555 Registrations No upcoming registrations Medals No medals listed",
         "score": 0.42465055,
         "raw_content": null,
-        "id": "60b320-01"
+        "id": "bbb8b0-01"
       },
       {
         "url": "https://jiujitsu.net/about",
@@ -52,7 +52,7 @@
         "content": "Q: Are you going to track kids divisions?\n\nA: We have decided to store a searchable list of teen matches as some of these athletes are beginning their serious competitive journey in the sport. However, we do not compute ratings for teens and we do not track younger divisions in order to promote a healthy competitive environment for children.\n\nQ: What are the \"Elite\" badges on some athlete profiles?\n\nA: We assign an \"Elite\" badge to athletes whose ratings are among the top competitors in the same belt, weight and age divisions (or across all weights in the same age, a.k.a. Pound-for-Pound / P4P). These badges are a mark of achievement and allow fans to easily recognize when an elite athlete is competing and follow their progress.\n\nThere are three levels of Elite badges: [...] We make some adjustments to our scoring algorithm when we detect athletes have changed rank or age divisions. This is intended to keep the ratings of infrequent competitors in line with the overall skill level of their new division. We're happy to answer questions about our methodology or a particular athlete's rating if you contact us.\n\nQ: What about open class?\n\nA: Open class is a special case. In any other weight division, a match is, in theory, a fair test of skill because both competitors are required to make weight. If we rated open class matches the same as any other match, we would introduce bias into the system because the advantage of being a heavier weight would not be accounted for. [...] If you would like a copy of our source data for research purposes, contact us and we'll be happy to help. You have permission to use data or screenshots from this site in articles, blog posts, and other media, but we ask that you credit JiuJitsu.net. All other uses of our data, including commercial use, is prohibited without an explicit license.\n\nWhile we only rank athletes who compete in the International Brazilian Jiu-Jitsu Federation, this site is not affiliated, endorsed by, or associated with the IBJJF.\n\nThe rankings and ratings published here are independent estimates generated by our own methods and data processing. They do not follow the IBJJF's official ranking standards, rules, or internal processes.",
         "score": 0.39163858,
         "raw_content": null,
-        "id": "55e37b-02"
+        "id": "d8ecde-02"
       },
       {
         "url": "https://jiujitsu.net/athlete/adi-dumpor",
@@ -60,7 +60,7 @@
         "content": "Adi Dumpor Rating: 1,075 | Belt: WHITE | Team: Pound for Pound Deutschland | Country: Ranks No ranks available Registrations 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - WHITE / Master 2 / Male / Medium Heavy Medals No medals listed",
         "score": 0.34820172,
         "raw_content": null,
-        "id": "296c54-03"
+        "id": "c5a42f-03"
       },
       {
         "url": "https://jiujitsu.net/athlete/julian-marcel-hubel",
@@ -68,7 +68,15 @@
         "content": "Julian Marcel Hubel Rating: 1,148 | Belt: WHITE | Team: Pound for Pound Deutschland | Country: Ranks No ranks available Registrations 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - WHITE / Adult / Male / Feather Medals No medals listed",
         "score": 0.33928013,
         "raw_content": null,
-        "id": "aafb48-04"
+        "id": "3c2e5e-04"
+      },
+      {
+        "url": "https://jiujitsu.net",
+        "title": "JiuJitsu.net — Rankings, Videos, News and More",
+        "content": "Adult Male Black Belt P4P Rankings Not affiliated with the IBJJF. Rank Athlete Country Rating Matches 1 Tainan Dalpra br 2574 2 Erich Munis br 2553 3 Adam Wardziński pl 2507 4 Diego Oliveira \"Pato\" br 2506 5 Andy Murasaki br 2496 6 Cole Abate us 2493 7 Vinicius Liberati br 2472 8 Tarcísio Santos br 2469 9 Jackson Nagai br 2463 10 Jansen Gomes \"Nenego\" br 2462 11 Matheus Gabriel br 2446 12 Mica Galvão br 2441 13 Fellipe Andrew br 2440 14 Meyram Maquine br 2438 15 Enderson Dias \"Varão\" br 2416 16 Leo Ferreira br 2407 17 Gabriel Galvao \"Caboja\" br 2403 18 Gabriel Ribeiro \"Veloso\" br 2376 19 Pablo Lavaselli ar 2373 20 Edu Alves br 2363 21 Samuel Nagai \"Samurai\" br 2353 22 Kennedy Maciel \"Cobrinha Jr\" br 2351 22 Uanderson Ferreira br 2351 24 Lucas Bonis \"Coruja\" br 2347 24 Pablo Oliveira br [...] 2351 24 Lucas Bonis \"Coruja\" br 2347 24 Pablo Oliveira br 2347 26 Joao Mendes \"Bisnaga\" br 2346 27 Gustavo Batista \"Braguinha\" br 2344 28 Nolan Stuart us 2341 29 Gutemberg Pereira br 2339 30 Horlando Monteiro br 2334 31 Richar Nogueira br 2333 32 Emerson Victor br 2329 33 Pedro Maia br 2327 34 Murilo Amaral br 2324 35 Mateus Moraes br 2323 36 Filipinho Assis br 2321 37 Helder Rodrigues \"Tropeço\" br 2320 37 Jeferson Silva \"Tijolo\" br 2320 39 Wallisson \"Tarta\" Oliveira br 2317 39 Rerisson Gabriel br 2317 41 Pedro Machado br 2316 42 Marcos Gomes br 2314 42 Diego Sodré br 2314 44 Rafael Gamba br 2313 45 Luis Oliveira \"Cantareira\" br 2312 45 Ricardo Evangelista \"Jegue\" br 2312 47 Alex Sodré br 2311 48 Mateo Cardona us 2310 48 Manuel Ribamar br 2310 48 Elijah Dorsey \"Big Breakfast\" us 2310",
+        "score": 0.3332862,
+        "raw_content": null,
+        "id": "48d0ff-05"
       },
       {
         "url": "https://jiujitsu.net/team/pound-for-pound-deutschland",
@@ -76,7 +84,7 @@
         "content": "Adult Male Black Belt P4P Rankings Not affiliated with the IBJJF. Rank Athlete Country Rating Matches 1 Tainan Dalpra br 2574 2 Erich Munis br 2553 3 Adam Wardziński pl 2507 4 Diego Oliveira \"Pato\" br 2506 5 Andy Murasaki br 2496 6 Cole Abate us 2493 7 Vinicius Liberati br 2472 8 Tarcísio Santos br 2469 9 Jackson Nagai br 2463 10 Jansen Gomes \"Nenego\" br 2462 11 Matheus Gabriel br 2446 12 Mica Galvão br 2441 13 Fellipe Andrew br 2440 14 Meyram Maquine br 2438 15 Enderson Dias \"Varão\" br 2416 16 Leo Ferreira br 2407 17 Gabriel Galvao \"Caboja\" br 2403 18 Gabriel Ribeiro \"Veloso\" br 2376 19 Pablo Lavaselli ar 2373 20 Edu Alves br 2363 21 Samuel Nagai \"Samurai\" br 2353 22 Kennedy Maciel \"Cobrinha Jr\" br 2351 22 Uanderson Ferreira br 2351 24 Lucas Bonis \"Coruja\" br 2347 24 Pablo Oliveira br [...] 2351 24 Lucas Bonis \"Coruja\" br 2347 24 Pablo Oliveira br 2347 26 Joao Mendes \"Bisnaga\" br 2346 27 Gustavo Batista \"Braguinha\" br 2344 28 Nolan Stuart us 2341 29 Gutemberg Pereira br 2339 30 Horlando Monteiro br 2334 31 Richar Nogueira br 2333 32 Emerson Victor br 2329 33 Pedro Maia br 2327 34 Murilo Amaral br 2324 35 Mateus Moraes br 2323 36 Filipinho Assis br 2321 37 Helder Rodrigues \"Tropeço\" br 2320 37 Jeferson Silva \"Tijolo\" br 2320 39 Wallisson \"Tarta\" Oliveira br 2317 39 Rerisson Gabriel br 2317 41 Pedro Machado br 2316 42 Marcos Gomes br 2314 42 Diego Sodré br 2314 44 Rafael Gamba br 2313 45 Luis Oliveira \"Cantareira\" br 2312 45 Ricardo Evangelista \"Jegue\" br 2312 47 Alex Sodré br 2311 48 Mateo Cardona us 2310 48 Manuel Ribamar br 2310 48 Elijah Dorsey \"Big Breakfast\" us 2310",
         "score": 0.3332862,
         "raw_content": null,
-        "id": "374c2c-05"
+        "id": "9471d3-06"
       },
       {
         "url": "https://jiujitsu.net/team/carlson-gracie-team",
@@ -84,7 +92,7 @@
         "content": "Adult Male Black Belt P4P Rankings Not affiliated with the IBJJF. Rank Athlete Country Rating Matches 1 Tainan Dalpra br 2574 2 Erich Munis br 2553 3 Adam Wardziński pl 2507 4 Diego Oliveira \"Pato\" br 2506 5 Andy Murasaki br 2496 6 Cole Abate us 2493 7 Vinicius Liberati br 2472 8 Tarcísio Santos br 2469 9 Jackson Nagai br 2463 10 Jansen Gomes \"Nenego\" br 2462 11 Matheus Gabriel br 2446 12 Mica Galvão br 2441 13 Fellipe Andrew br 2440 14 Meyram Maquine br 2438 15 Enderson Dias \"Varão\" br 2416 16 Leo Ferreira br 2407 17 Gabriel Galvao \"Caboja\" br 2403 18 Gabriel Ribeiro \"Veloso\" br 2376 19 Pablo Lavaselli ar 2373 20 Edu Alves br 2363 21 Samuel Nagai \"Samurai\" br 2353 22 Kennedy Maciel \"Cobrinha Jr\" br 2351 22 Uanderson Ferreira br 2351 24 Pablo Oliveira br 2347 24 Lucas Bonis \"Coruja\" br [...] 2351 24 Pablo Oliveira br 2347 24 Lucas Bonis \"Coruja\" br 2347 26 Joao Mendes \"Bisnaga\" br 2346 27 Gustavo Batista \"Braguinha\" br 2344 28 Nolan Stuart us 2341 29 Gutemberg Pereira br 2339 30 Horlando Monteiro br 2334 31 Richar Nogueira br 2333 32 Emerson Victor br 2329 33 Rafael Gamba br 2328 34 Pedro Maia br 2327 35 Murilo Amaral br 2324 36 Mateus Moraes br 2323 37 Filipinho Assis br 2321 38 Jeferson Silva \"Tijolo\" br 2320 38 Helder Rodrigues \"Tropeço\" br 2320 40 Wallisson \"Tarta\" Oliveira br 2317 40 Rerisson Gabriel br 2317 42 Pedro Machado br 2316 43 Marcos Gomes br 2314 43 Diego Sodré br 2314 45 Luis Oliveira \"Cantareira\" br 2312 45 Ricardo Evangelista \"Jegue\" br 2312 47 Alex Sodré br 2311 48 Manuel Ribamar br 2310 48 Mateo Cardona us 2310 48 Elijah Dorsey \"Big Breakfast\" us 2310",
         "score": 0.33274388,
         "raw_content": null,
-        "id": "8cee66-06"
+        "id": "c50704-07"
       },
       {
         "url": "https://jiujitsu.net/athlete/arapovic-muamer",
@@ -92,15 +100,7 @@
         "content": "Arapovic Muamer Rating: 1,270 | Belt: BLUE | Team: Pound for Pound Deutschland | Country: Ranks No ranks available Registrations 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - BLUE / Master 1 / Male / Light Medals 2026-07-04: Venice Jesolo International Open IBJJF Jiu-Jitsu Championship 2026 - BLUE / Master 1 / Male / Open Class (Place 3)",
         "score": 0.32648614,
         "raw_content": null,
-        "id": "751872-07"
-      },
-      {
-        "url": "https://jiujitsu.net/athlete/joao-vilares-pereira",
-        "title": "JiuJitsu.net — Rankings, Videos, News and More",
-        "content": "Title: JiuJitsu.net — Rankings, Videos, News and More\nJoao Vilares Pereira Rating: 1,537 | Belt: PURPLE | Team: Gracie Barra BJJ | Country: Ranks Male / Adult / PURPLE / : Rank 1019, Rating 1537 Male / Adult / PURPLE / Middle: Rank 204, Rating 1537 Registrations 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - PURPLE / Adult / Male / Middle Medals 2026-07-04: Portugal GrandSlam 2026 - PURPLE / Adult / Male / Middle (Place 2).",
-        "score": 0.320077,
-        "raw_content": null,
-        "id": "3fd07e-08"
+        "id": "244629-08"
       },
       {
         "url": "https://jiujitsu.net/athlete/rebecca-hieber",
@@ -108,11 +108,11 @@
         "content": "Rebecca Hieber Rating: 1,232 | Belt: WHITE | Team: Pound for Pound Deutschland | Country: Ranks No ranks available Registrations 2026-12-05: Dublin Fall International Open IBJJF Jiu-Jitsu Championship 2026 - WHITE / Adult / Female / Light 2027-01-13: European IBJJF Jiu-Jitsu Championship 2027 - WHITE / Adult / Female / Light Medals 2026-06-21: Munich International Open IBJJF Jiu-Jitsu Championship 2026 - WHITE / Adult / Female / Light (Place 1)",
         "score": 0.29695997,
         "raw_content": null,
-        "id": "72b913-09"
+        "id": "66032f-09"
       }
     ],
-    "response_time": 3.64,
-    "request_id": "9a99944c-4c94-45f2-8bfc-0518cfdd4f99"
+    "response_time": 1.55,
+    "request_id": "0ea13f09-dc7a-48ed-86d1-7157adaae59b"
   },
   "errors": []
 }
