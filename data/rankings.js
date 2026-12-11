@@ -1,5 +1,5 @@
 window.RANKINGS = {
-  "updated": "2026-12-10T22:05:51.634Z",
+  "updated": "2026-12-11T22:58:33.790Z",
   "source": "jiujitsu.net (unofficial IBJJF · Weisshart Elo) via Tavily",
   "scope": "Gi · Pound-for-Pound (top of the open ranking)",
   "count": 0,
